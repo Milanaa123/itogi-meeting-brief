@@ -1,1 +1,10 @@
-{"outputDirectory":"public","functions":{"api/summarize.js":{"maxDuration":30}}}
+{
+  "framework": null,
+  "buildCommand": "",
+  "outputDirectory": "public",
+  "functions": {
+    "api/summarize.js": {
+      "maxDuration": 30
+    }
+  }
+}
